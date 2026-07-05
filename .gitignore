@@ -12,6 +12,8 @@ __pycache__/
 env/
 venv/
 .venv/
+.env/
+/gemini_key.txt
 pip-log.txt
 pip-delete-this-directory.txt
 
